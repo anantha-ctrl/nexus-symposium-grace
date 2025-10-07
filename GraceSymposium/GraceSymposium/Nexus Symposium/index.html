@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus'25</title>
+  <link rel="icon" href="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <style>
+     /* Loader Styles */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 50% #000 transparent;
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+
+  .loader-content {
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Logo Animation */
+  .loader-content img {
+    width: 100px;
+    animation: pulse 2s infinite;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid #00ffcc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+
+  /* Animations */
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hide loader smoothly */
+  #loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Logo">
+    <div class="spinner"></div>
+    <p>Loading Nexus'25...</p>
+  </div>
+</div>
+
+<header>
+  <nav>
+    <div class="logo">NEXUS'25</div>
+    <button class="nav-toggle" aria-label="Open navigation">
+      <span class="hamburger"></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="register.html">Register Now</a></li>
+      <li><a href="#coordinators-section">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="hero-section">
+  <div class="hero-content">
+    <div class="logo-container">
+      <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Grace College of Engineering Logo" class="college-logo">
+    </div>
+
+    <div class="animated-text">
+      <h1 class="institution-name">GRACE COLLEGE OF ENGINEERING</h1>
+    </div>
+    <div class="animated-text delay-2">
+      <p class="department">DEPARTMENTS OF COMPUTER SCIENCE AND ENGINEERING</p>
+    </div>
+    <div class="animated-text delay-5">
+      <p class="association-name">PEACE</p>
+    </div>
+    <div class="animated-text delay-6">
+      <p class="presentation-text">PROUDLY PRESENTS</p>
+    </div>
+    <div class="animated-text delay-7">
+      <div class="center-logo">
+        <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759580648/nexus_o5tv8g.png" alt="grace coe Logo">
+      </div>
+    </div>
+    <div class="animated-text delay-8">
+      <h1 class="event-title">NEXUS'25</h1>
+    </div>
+    <div class="animated-text delay-9">
+      <p class="subtitle">A NATIONAL LEVEL TECHNICAL SYMPOSIUM</p>
+    </div>
+    <div class="animated-text delay-10">
+      <p class="event-date">October 17, 2025</p>
+    </div>
+    <div class="animated-text delay-11">
+      <a href="about.html" class="register-button">Register Now</a>
+    </div>
+  </div>
+</main>
+
+<script src="./assets/js/script.js"></script>
+<script>
+  // Hide loader when page fully loads
+  window.addEventListener('load', function() {
+    const loader = document.getElementById('loader');
+    loader.classList.add('hidden');
+  });
+
+  // Disable right click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    // alert("Inspect is disabled 🚫");
+  });
+
+  // Disable some common inspect shortcuts
+  document.addEventListener('keydown', function(e) {
+    // F12
+    if (e.key === "F12") {
+      e.preventDefault();
+    }
+    // Ctrl+Shift+I / Ctrl+Shift+J / Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source)
+    if (e.ctrlKey && e.key === "u") {
+      e.preventDefault();
+    }
+  });
+
+</script>
+
+<!-- Footer -->
+<!-- <footer class="footer-section">
+  <div class="footer-container">
+    <div class="footer-about">
+      <h3>Nexus'25</h3>
+      <p>A national-level technical symposium proudly organized by Grace College of Engineering, Department of Computer Science and Engineering.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="#coordinators-section">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: <a href="mailto:info@grace.edu.in">info@grace.edu.in</a></p>
+      <p>Phone: +91-1234567890</p>
+      <div class="social-icons">
+        <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/facebook-new.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/instagram-new.png"/></a>
+        <a href="#"><img src="https://img.icons8.com/ios-filled/24/ffffff/twitter.png"/></a>
+      </div>
+    </div>
+  </div> -->
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Nexus'25 | Grace College of Engineering | All Rights Reserved</p>
+    <p>Designed & Developed by Anantha Kumar G</p>
+  </div>
+</footer>
+
+
+</body>
+</html>

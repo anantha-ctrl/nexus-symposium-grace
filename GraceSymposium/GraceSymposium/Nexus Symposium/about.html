@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus'25</title>
+    <link rel="icon" href="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <style>
+     /* Loader Styles */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+
+  .loader-content {
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Logo Animation */
+  .loader-content img {
+    width: 100px;
+    animation: pulse 2s infinite;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid #00ffcc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+
+  /* Animations */
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hide loader smoothly */
+  #loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Logo">
+    <div class="spinner"></div>
+    <p>Loading Nexus'25...</p>
+  </div>
+</div>
+<header>
+    <nav>
+        <div class="logo"><a href="index.html">NEXUS'25</a></div>
+        <button class="nav-toggle" aria-label="Open navigation"><span class="hamburger"></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register Now</a></li>
+            <li><a href="#coordinators-section">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="hero-section">
+        <div class="hero-content animated-text">
+            <h1 class="event-title">About Nexus'25</h1>
+            <p class="about-text">Nexus’25, organized by the Department of Computer Science and Engineering, is a premier technical symposium that brings together students and innovators to showcase skills, share ideas, and drive innovation. Featuring paper presentations, web splash, bug bounty, and more, the event is a hub for creativity, collaboration, and exploring the latest trends in Computer Science.</p>
+        </div>
+        <div class="hero-content animated-text delay-1">
+            <a href="events.html" class="register-button">Register for Events</a>
+        </div>
+    </main>
+
+    <script src="./assets/js/script.js"></script>
+    <script>
+  // Hide loader when page fully loads
+  window.addEventListener('load', function() {
+    const loader = document.getElementById('loader');
+    loader.classList.add('hidden');
+  });
+
+  // Disable right click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    // alert("Inspect is disabled 🚫");
+  });
+
+  // Disable some common inspect shortcuts
+  document.addEventListener('keydown', function(e) {
+    // F12
+    if (e.key === "F12") {
+      e.preventDefault();
+    }
+    // Ctrl+Shift+I / Ctrl+Shift+J / Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source)
+    if (e.ctrlKey && e.key === "u") {
+      e.preventDefault();
+    }
+  });
+
+</script>
+</body>
+</html>

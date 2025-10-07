@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus'25</title>
+    <link rel="icon" href="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <style>
+     /* Loader Styles */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+
+  .loader-content {
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Logo Animation */
+  .loader-content img {
+    width: 100px;
+    animation: pulse 2s infinite;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid #00ffcc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+
+  /* Animations */
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hide loader smoothly */
+  #loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Logo">
+    <div class="spinner"></div>
+    <p>Loading Nexus'25...</p>
+  </div>
+</div>
+<header>
+    <nav>
+        <div class="logo"><a href="index.html">NEXUS'25</a></div>
+        <button class="nav-toggle" aria-label="Open navigation"><span class="hamburger"></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register Now</a></li>
+            <li><a href="#coordinators-section">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <main class="events-section">
+        <h1 class="events-main-title">TECHNICAL EVENTS</h1>
+        <div class="events-container">
+            <div class="event-box">
+                <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759242219/paper_presentation_lijlnf.png" alt="Paper Presentation" class="event-image">
+                <h2 class="event-title">1. PAPER PRESENTATION</h2>
+                <button class="view-details-btn" data-target="modal-paper-presentation">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759243463/unnamed_jvphbf.png" alt="Web Splash" class="event-image">
+                <h2 class="event-title">2. WEB SPLASH</h2>
+                <button class="view-details-btn" data-target="modal-thinktrix">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759251204/Bug-Bounty-Village-logo_du3cek.jpg" alt="Bug Bounty" class="event-image">
+                <h2 class="event-title">3. BUG BOUNTY</h2>
+                <button class="view-details-btn" data-target="modal-adventure-trail">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759252102/R.75f7000e7bf3e20094025dfbc8eea756_uuwvhi.jpg" alt="Technical Quiz" class="event-image">
+                <h2 class="event-title">4. TECHNICAL QUIZ</h2>
+                <button class="view-details-btn" data-target="modal-think-and-throw">View Details</button>
+            </div>
+        </div>
+
+        <div class="next-page-container">
+            <a href="non_technical_events.html" class="next-btn">Next &rarr;</a>
+        </div>
+    </main>
+    
+    <div id="modal-paper-presentation" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Paper Presentation</h1>
+                
+                <h2 class="modal-subtitle">Guidelines & Rules</h2>
+                <div class="rule-section">
+                    <h3>1. Team Formation</h3>
+                    <ul>
+                        <li>A team can consist of up to 3 or 4 participants.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>2. Paper Submission</h3>
+                    <ul>
+                        <li>Papers must be prepared in IEEE format (Abstract + Full Paper).</li>
+                        <li>A soft copy should be submitted before the given deadline.</li>
+                        <li>Plagiarism limit: ≤ 20%.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>3. Presentation Guidelines</h3>
+                    <ul>
+                        <li>Each team will get 7 minutes for their PPT presentation.</li>
+                        <li>3 minutes will be reserved for Q&A.</li>
+                        <li>Presentation should be limited to 12–15 slides.</li>
+                    </ul>
+                </div>
+                <!-- <div class="rule-section">
+                    <h3>4. Domains</h3>
+                    <p>Participants may select one domain from the following:</p>
+                    <ul>
+                        <li>Internet of Things (IoT)</li>
+                        <li>VLSI Design</li>
+                        <li>Embedded Systems</li>
+                        <li>Artificial Intelligence & Machine Learning in Electronics</li>
+                        <li>Robotics & Automation</li>
+                        <li>Antennas & Microwave Engineering</li>
+                        <li>Signal Processing</li>
+                        <li>Image Processing</li>
+                        <li>Biomedical Electronics</li>
+                        <li>5G/6G Communication</li>
+                    </ul>
+                </div> -->
+                <div class="rule-section">
+                    <h3>4. General Rules</h3>
+                    <ul>
+                        <li>All submissions and presentations must be original and within the plagiarism limit.</li>
+                        <li>Teams must adhere strictly to time limits.</li>
+                        <li>The decision of the judges will be **final and binding**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-thinktrix" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">WEB SPLASH</h1>
+                
+                <h2 class="modal-subtitle">Event Overview</h2>
+                <div class="rule-section">
+                    <ul>
+                        <li>**Team Size**: 2–3 members</li>
+                        <li>**Rounds**: 3 engaging stages</li>
+                        <ol>
+                            <li>**BINGO** – Mark electrical symbols to strike five in a row.</li>
+                            <li>**Transmitter & Receiver** – Act or draw to convey electrical terms within time.</li>
+                            <li>**Build it Right (BIR)** – Recreate a memorized circuit diagram with your team.</li>
+                        </ol>
+                    </ul>
+                </div>
+                <h2 class="modal-subtitle">Guidelines</h2>
+                <div class="rule-section">
+                    <ul>
+                        <li>Clear teamwork and quick decision-making are key to progress.</li>
+                        <li>Creativity in conveying and interpreting clues will give teams an edge.</li>
+                        <li>Accuracy matters the most in the final round.</li>
+                    </ul>
+                </div>
+                <h2 class="modal-subtitle">Rules</h2>
+                <div class="rule-section">
+                    <ul>
+                        <li>Each team must consist of **2–3 members**.</li>
+                        <li>**No cheating** or unfair practices – violation leads to disqualification.</li>
+                        <li>The **judges’ decision is final**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="modal-adventure-trail" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Adventure Trail</h1>
+                <p class="modal-description">Adventure Trail is an exciting and challenging game where participants move through multiple technical rounds to prove their skills in electronics and problem-solving. Each round unlocks the clue to the next stage, making it a true trail of adventure.</p>
+                <h2 class="modal-subtitle">Team Size: 2 members per team</h2>
+                <h2 class="modal-subtitle">Rounds</h2>
+                <ol>
+                    <li>**QR Hunt** – Within 5 minutes, participants must find the hidden QR codes pasted around the campus. After scanning, a technical question (MCQ) will appear. Teams must score at least the passing mark to receive the clue for the next round.</li>
+                    <li>**Debug the Circuit** – Based on the hint, shortlisted participants will move to the next venue. Here, they will be given a faulty circuit. Teams must debug and correct the circuit within the given time to qualify for the next round.</li>
+                    <li>**Wiring Challenge** – In the final round, each team will be given one circuit diagram selected from a set of 25 diagrams. They must draw the wiring correctly within the given time limit.</li>
+                </ol>
+                <h2 class="modal-subtitle">Rules</h2>
+                <ol>
+                    <li>Only 2 members are allowed per team.</li>
+                    <li>Participants must bring their own mobile phones with proper internet connection.</li>
+                    <li>Time limits must be strictly followed in every round.</li>
+                    <li>Use of unfair means will lead to disqualification.</li>
+                    <li>The theme will be based on the Electronics domain.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-think-and-throw" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Think & Throw</h1>
+                <p class="modal-description">Think & Throw is a fun-filled game where teams answer questions correctly to roll the dice and move forward along the track.</p>
+                <h2 class="modal-subtitle">Team Size: 2–3 members</h2>
+                <h2 class="modal-subtitle">Rounds: 3</h2>
+                <ol>
+                    <li>**Trial of Trivia** – Answer technical or non-technical questions correctly to move across the track.</li>
+                    <li>**Memory Flash** – Find the correct answer based on given clues.</li>
+                    <li>**Logo Charades** – Play a fun round of dumb charades to guess answers based on the given topic.</li>
+                </ol>
+                <h2 class="modal-subtitle">Guidelines</h2>
+                <ul>
+                    <li>Think of the answer before the time limit exceeds.</li>
+                    <li>Teamwork is the key to winning.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <script src="./assets/js/script.js"></script>
+    <script>
+  // Hide loader when page fully loads
+  window.addEventListener('load', function() {
+    const loader = document.getElementById('loader');
+    loader.classList.add('hidden');
+  });
+
+  // Disable right click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    // alert("Inspect is disabled 🚫");
+  });
+
+  // Disable some common inspect shortcuts
+  document.addEventListener('keydown', function(e) {
+    // F12
+    if (e.key === "F12") {
+      e.preventDefault();
+    }
+    // Ctrl+Shift+I / Ctrl+Shift+J / Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source)
+    if (e.ctrlKey && e.key === "u") {
+      e.preventDefault();
+    }
+  });
+
+</script>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus'25</title>
+    <link rel="icon" href="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <style>
+     /* Loader Styles */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+
+  .loader-content {
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Logo Animation */
+  .loader-content img {
+    width: 100px;
+    animation: pulse 2s infinite;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid #00ffcc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+
+  /* Animations */
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hide loader smoothly */
+  #loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Logo">
+    <div class="spinner"></div>
+    <p>Loading Nexus'25...</p>
+  </div>
+</div>
+<header>
+    <nav>
+        <div class="logo"><a href="index.html">NEXUS'25</a></div>
+        <button class="nav-toggle" aria-label="Open navigation"><span class="hamburger"></span></button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register Now</a></li>
+            <li><a href="#coordinators-section">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="events-section">
+        <h1 class="events-main-title">NON-TECHNICAL EVENTS</h1>
+        <div class="events-container">
+            <div class="event-box">
+                <img src="jam_image.png" alt="Just A Minute" class="event-image">
+                <h2 class="event-title">1. Just A Minute</h2>
+                <button class="view-details-btn" data-modal-target="#modal-jam">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="story_circle_image.png" alt="Story Circle" class="event-image">
+                <h2 class="event-title">2. Story Circle</h2>
+                <button class="view-details-btn" data-modal-target="#modal-story-circle">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="shortfilm_image.png" alt="Short Film Contest" class="event-image">
+                <h2 class="event-title">3. Short Film Contest</h2>
+                <button class="view-details-btn" data-modal-target="#modal-short-film">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="electro_bollywood_image.jpeg" alt="Electro Bollywood" class="event-image">
+                <h2 class="event-title">4. CineFiesta</h2>
+               <button class="view-details-btn" data-modal-target="#modal-cinefiesta">View Details</button>
+            </div>
+
+            <div class="event-box">
+                <img src="esports_image.png" alt="E-Games" class="event-image">
+                <h2 class="event-title">5. E-Games</h2>
+                <button class="view-details-btn" data-modal-target="#modal-e-games">View Details</button>
+            </div>
+        </div>
+
+        <div class="next-page-container">
+            <a href="register.html" class="next-btn">Register Now &rarr;</a>
+        </div>
+    </main>
+    
+    <div id="modal-jam" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Just A Minute (JAM)</h1>
+                <p class="modal-description">A fun and challenging event to test participants’ spontaneity, quick thinking, and communication skills. Contestants must speak on a given topic for one minute without hesitation, repetition, or deviation.</p>
+
+                <h2 class="modal-subtitle">Guidelines & Rules</h2>
+                <div class="rule-section">
+                    <h3>1. Participation</h3>
+                    <ul><li>Individual participation only.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>2. Topic Selection</h3>
+                    <ul>
+                        <li>Topics will be given **on the spot**.</li>
+                        <li>Participants will get **15 seconds to think** before speaking.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>3. Speaking Rules</h3>
+                    <ul>
+                        <li>Each participant must speak for **1 minute** on the topic.</li>
+                        <li>Bonus points may be awarded for volunteering to start first.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>4. Judging</h3>
+                    <ul>
+                        <li>Points will be awarded by judges based on **fluency, clarity, content, and confidence**.</li>
+                        <li>Judges’ decisions will be **final**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-story-circle" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Story Circle</h1>
+                <p class="modal-description">Story Circle is a creative event designed to test imagination, teamwork, and storytelling skills. Teams will build a story together, carrying the flow from one member to the next.</p>
+                <h2 class="modal-subtitle">Guidelines & Rules</h2>
+                <div class="rule-section">
+                    <h3>1. Team Formation</h3>
+                    <ul><li>Each team must have **3 members**.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>2. Story Initiation</h3>
+                    <ul><li>A lot containing the **story beginning** will be provided on the spot.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>3. Preparation Time</h3>
+                    <ul><li>Teams will get **1 minute** to prepare.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>4. Story Delivery</h3>
+                    <ul><li>Team members must narrate the story **one after another in sequence**, maintaining flow and continuity.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>5. Judging</h3>
+                    <ul>
+                        <li>Evaluation will be based on **creativity, coherence, teamwork, and delivery**.</li>
+                        <li>Judges’ decisions will be **final**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-short-film" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">Short Film Contest</h1>
+                <p class="modal-description">The Short Film Contest is a platform to showcase creativity, storytelling, and filmmaking skills. Participants can create impactful short films that highlight innovation, ideas, or social messages in a cinematic way.</p>
+                <h2 class="modal-subtitle">Guidelines & Rules</h2>
+                <div class="rule-section">
+                    <h3>1. Team Formation</h3>
+                    <ul><li>Each team must have **2 members**.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>2. Duration</h3>
+                    <ul><li>Short film must be between **5–10 minutes**.</li></ul>
+                </div>
+                <div class="rule-section">
+                    <h3>3. Theme</h3>
+                    <ul>
+                        <li>Films can be based on **social issues, innovation, technology, or inspirational ideas**.</li>
+                        <li>Content must be **original** and suitable for a general audience.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>4. Submission</h3>
+                    <ul>
+                        <li>Short films must be submitted as a **Google Drive link** shared before the deadline.</li>
+                        <li>Ensure the link has the correct **viewing permissions** enabled.</li>
+                        <li>Background music, visuals, and dialogues should be free from copyright violations.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>5. Content Restrictions</h3>
+                    <ul>
+                        <li>**No defamation, abusive content, or portrayal of violence** is allowed.</li>
+                        <li>Any entry violating this will be **disqualified immediately**.</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>6. Judging</h3>
+                    <ul>
+                        <li>Entries will be evaluated based on **storyline, creativity, direction, cinematography, and overall impact**.</li>
+                        <li>Judges’ decisions will be **final**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-cinefiesta" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-inner-content">
+            <h1 class="modal-title">🎬 CineFiesta</h1>
+            <p class="modal-description">Get ready to test your filmy knowledge, quick wit, and creativity in this exciting event packed with music, movies, and madness!</p>
+            
+            <h2 class="modal-subtitle">Team Size</h2>
+            <div class="rule-section">
+                <ul>
+                    <li>3 members per team</li>
+                </ul>
+            </div>
+
+            <h2 class="modal-subtitle">Event Rounds</h2>
+            <div class="rule-section">
+                <ul>
+                    <li>**Round 1: Attankshari Reloaded** – A musical twist that will keep you on your toes!</li>
+                    <li>**Round 2: Spot the Poster** – Sharpen your eyes and movie memory.</li>
+                    <li>**Round 3: Dialogue Dhamaka** – Where acting skills meet guessing power.</li>
+                </ul>
+                <p class="modal-description"><em>(Round details will be revealed on the spot – expect surprises!)</em></p>
+            </div>
+
+            <h2 class="modal-subtitle">Rules & Guidelines</h2>
+            <div class="rule-section">
+                <ul>
+                    <li>Teams must consist of **exactly 3 members**.</li>
+                    <li>The decision of the coordinators/judges will be final.</li>
+                    <li>Use of mobile phones or external help during the rounds is strictly prohibited.</li>
+                    <li>Respect time limits – late responses may cost you points.</li>
+                    <li>Have fun, participate enthusiastically, and keep the spirit.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <div id="modal-e-games" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-inner-content">
+                <h1 class="modal-title">E-Games</h1>
+                <p class="modal-description">Get ready to showcase your gaming skills and teamwork in the most thrilling battle arenas! Compete with your squad and aim for victory.</p>
+                <h2 class="modal-subtitle">Categories</h2>
+                <div class="rule-section">
+                    <h3>1. BGMI (Battlegrounds Mobile India)</h3>
+                    <ul>
+                        <li>Team size: **Maximum 4 members**</li>
+                        <li>Each player must have their own **mobile device**</li>
+                        <li>A **proper internet connection** is mandatory</li>
+                    </ul>
+                </div>
+                <div class="rule-section">
+                    <h3>2. Free Fire</h3>
+                    <ul>
+                        <li>Team size: **Maximum 4 members**</li>
+                        <li>Each player must have their own **mobile device**</li>
+                        <li>A **proper internet connection** is mandatory</li>
+                    </ul>
+                </div>
+                <h2 class="modal-subtitle">General Rules</h2>
+                <ul>
+                    <li>Players must ensure their devices are fully charged and game-ready.</li>
+                    <li>Any use of hacks, cheats, or unfair practices will lead to **immediate disqualification**.</li>
+                    <li>The decision of the coordinators/judges will be **final**.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+    <script>
+  // Hide loader when page fully loads
+  window.addEventListener('load', function() {
+    const loader = document.getElementById('loader');
+    loader.classList.add('hidden');
+  });
+
+  // Disable right click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    // alert("Inspect is disabled 🚫");
+  });
+
+  // Disable some common inspect shortcuts
+  document.addEventListener('keydown', function(e) {
+    // F12
+    if (e.key === "F12") {
+      e.preventDefault();
+    }
+    // Ctrl+Shift+I / Ctrl+Shift+J / Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source)
+    if (e.ctrlKey && e.key === "u") {
+      e.preventDefault();
+    }
+  });
+
+</script>
+</body>
+</html>

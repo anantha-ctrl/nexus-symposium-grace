@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus'25</title>
+    <link rel="icon" href="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <style>
+     /* Loader Styles */
+  #loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.5s ease, visibility 0.5s ease;
+  }
+
+  .loader-content {
+    text-align: center;
+    color: #fff;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Logo Animation */
+  .loader-content img {
+    width: 100px;
+    animation: pulse 2s infinite;
+  }
+
+  /* Spinner */
+  .spinner {
+    border: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 6px solid #00ffcc;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1s linear infinite;
+    margin: 20px auto;
+  }
+
+  /* Animations */
+  @keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+  }
+
+  @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  /* Hide loader smoothly */
+  #loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+  }
+  </style>
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-content">
+    <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1758813951/logo_eq52wb.png" alt="Logo">
+    <div class="spinner"></div>
+    <p>Loading Nexus'25...</p>
+  </div>
+</div>
+<header>
+    <nav>
+        <div class="logo"><a href="index.html">NEXUS'25</a></div>
+        <button class="nav-toggle" aria-label="Open navigation">
+            <span class="hamburger"></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="register.html">Register Now</a></li>
+            <li><a href="#coordinators-section">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main class="register-section">
+        <div class="register-content-container animated-section delay-1">
+            <h1 class="register-main-title">READY TO COMPETE?</h1>
+            <div class="description-box">
+                <p class="register-description">
+                    <span class="yellow-bold-text">Secure your spot in the symposium. Certificates will be provided for all participants, and exciting prizes await the winners. Register now and get ready to emerge victorious!</span>
+                </p>
+            </div>
+            <a href="https://docs.google.com/forms/" class="register-btn" target="_blank">REGISTER NOW</a>
+        </div>
+    </main>
+
+    <section class="about-college-section animated-section delay-2">
+        <h2 class="section-title">About College</h2>
+        <p class="college-description">
+            Grace College of Engineering, was established with an imperial vision to raise professionals and leaders of high academic calibre and unblemished character, nurtured with a strong zeal and dedication to serve humanity. The institution is the accomplishment of the vision of its Chairman, Mr C.M. Joshua and Vice-Chairman, Mr.S. Stephen to cater free professional education to the young rural society. The motive of the institution is to enable students to experience world class learning facilities and equip them with the state-of-the art technology to mould them into skilled professionals.
+        </p>
+    </section>
+
+    <div class="about-button-container animated-section delay-3">
+        <a href="https://grace.edu.in/" class="about-btn" target="_blank">Click to Know More →</a>
+    </div>
+
+    <section class="coordinators-section animated-section delay-4" id="coordinators-section">
+        <div class="coordinators-content">
+            <h3 class="coordinator-title red-bold">CHAIRMAN</h3>
+            <p class="coordinator-name">Mr C.M. Joshua</p>
+
+            <h3 class="coordinator-title red-bold">VICE-CHAIRMAN</h3>
+            <p class="coordinator-name">Mr.S. Stephen</p>
+
+            <h3 class="coordinator-title red-bold">PRINCIPAL</h3>
+            <p class="coordinator-name">Dr. S. Sidhardhan</p>
+            
+            <h3 class="coordinator-title red-bold">VICE PRINCIPAL</h3>
+            <p class="coordinator-name">Dr. M. D. Mohan Gift</p>
+
+            <h3 class="coordinator-title red-bold">IQAC - HEAD CONVENER</h3>
+            <p class="coordinator-name">Dr. G. Victor Emmanuel</p>
+            <p class="coordinator-details">Associate Professor, H&S</p>
+
+            <h3 class="coordinator-title red-bold">STAFF COORDINATORS:</h3>
+            <p class="coordinator-name">Mrs P. Joy Suganthy Bai</p>
+            <p class="coordinator-details">Assistant Professor</p>
+            <p class="coordinator-name">Ms. S. Abarna</p>
+            <p class="coordinator-details">Assistant Professor</p>
+
+            <h3 class="coordinator-title red-bold">STUDENT COORDINATORS:</h3>
+            <p class="coordinator-name">G. Anantha Kumar</p>
+            <p class="coordinator-details">📞98947 17941</p>
+            <p class="coordinator-name">P. Jeril</p>
+            <p class="coordinator-details">📞88381 28905</p>
+        </div>
+    </section>
+
+    <section class="connect-section animated-section delay-5">
+        <h3 class="connect-title red-bold">Connect with us</h3>
+        <!-- <p class="connect-link">
+            Follow us - <a href="https://www.instagram.com/semiconix25_peri?igsh=MTZsMjRwdmN0c203MA==" target="_blank">https://www.instagram.com/peri_x_verse25?igsh=MTZsMjRwdmN0c203MA==</a>
+        </p> -->
+        <p class="connect-link">
+            General queries - <a href="mailto:info@grace.edu.in">info@grace.edu.in</a>
+        </p>
+    </section>
+
+    <section class="location-section animated-section delay-6">
+        <div class="location-content">
+            <h2 class="section-title">Our Location</h2>
+            <div class="map-container">
+                <img src="https://res.cloudinary.com/de1tywvqm/image/upload/v1759253185/clg_wide_drone_by7hfg.jpg" alt="Map of GRACE College Of Engineering" class="location-map-image">
+            </div>
+            <p><i class="fas fa-home"></i> Tiruchendur Road , Mullakkadu Thoothukudi - 628 005.</p>
+            <a href="https://maps.app.goo.gl/KNtPTM6LSka4bwDMA" class="direction-btn" target="_blank">Get Directions →</a>
+        </div>
+    </section>
+    
+    <script src="./assets/js/script.js"></script>
+    <script>
+  // Hide loader when page fully loads
+  window.addEventListener('load', function() {
+    const loader = document.getElementById('loader');
+    loader.classList.add('hidden');
+  });
+
+  // Disable right click
+  document.addEventListener('contextmenu', function(e) {
+    e.preventDefault();
+    // alert("Inspect is disabled 🚫");
+  });
+
+  // Disable some common inspect shortcuts
+  document.addEventListener('keydown', function(e) {
+    // F12
+    if (e.key === "F12") {
+      e.preventDefault();
+    }
+    // Ctrl+Shift+I / Ctrl+Shift+J / Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && ["I", "J", "C"].includes(e.key)) {
+      e.preventDefault();
+    }
+    // Ctrl+U (View Source)
+    if (e.ctrlKey && e.key === "u") {
+      e.preventDefault();
+    }
+  });
+
+</script>
+</body>
+</html>
